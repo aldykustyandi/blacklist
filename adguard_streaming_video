@@ -1,9 +1,10 @@
 !di buat dari https://raw.githubusercontent.com/nextdns/piracy-blocklists/refs/heads/master/streaming-video
 !format block for addguard
 !1085 Line
+||21cineplex.com^$important
 ||www.mainichikpop.com^$important
-||m-new.cinema21.co.id^$important
-||tv.cinemakaca21.asia^$
+||m-new.cinema.co.id^$important
+||tv.cinemakaca.asia^$
 ||tv1.bioskopkita.asia^$
 ||tv2.lebahfilm21.cc^$
 ||tv1.cgvindo21.link^$
@@ -551,7 +552,7 @@
 ||knapsu.eu^
 ||kodiapps.com^
 ||ladresstina.com^
-||layarkaca21.onl^
+||layarkaca.onl^
 ||layarkacaxxi.biz^
 ||leflix.us^
 ||libertyvf.org^
@@ -706,8 +707,8 @@
 ||nortex.cc^
 ||novamovie.net^
 ||novatv.app^
-||nontonlayar21.com^
-||layar21.club^
+||nontonlayar.com^
+||layar.club^
 ||novelas360.com^
 ||noxx.is^
 ||noxx.to^
@@ -800,7 +801,7 @@
 ||putlocker123.me^
 ||putlocker123.to^
 ||putlocker123.video^
-||putlocker2021.net^
+||putlocker20.net^
 ||putlocker5movies.ch^
 ||putlocker5movies.site^
 ||putlocker9.cc^
@@ -1044,7 +1045,7 @@
 ||vumoo.to^
 ||wat32.com^
 ||watch0123movies.org^
-||watch2021.com^
+||watch20.com^
 ||watch32.is^
 ||watch4freemovies.com^
 ||watchcartoonsonline.la^
