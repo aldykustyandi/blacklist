@@ -1,6 +1,8 @@
 !di buat dari https://raw.githubusercontent.com/nextdns/piracy-blocklists/refs/heads/master/streaming-video
 !format block for addguard
 !1085 Line
+||jkt48.com^$important
+||m-new.cinema21.co.id^$important
 ||21cineplex.com^$important
 ||www.mainichikpop.com^$important
 ||m-new.cinema.co.id^$important
